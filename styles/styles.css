@@ -1,0 +1,179 @@
+/*--------------------------------------------------------- STYLES --------------------------------------------------------- */
+
+/*------------------------------------ FONT STYLES ------------------------------------ */
+/* 
+font-family: Roboto Serif
+
+
+
+*/
+
+/* ------------------------------------------------------------------------------------------------------------------------------------------ */
+
+
+
+
+
+
+
+
+
+/* -------------------------------------------------- Global Styles --------------------------------------------------*/
+
+:root {
+    --font-family: "Roboto Serif", sans-serif;
+
+    --main-heading-size: 5rem;
+    --main-heading-color: black;
+    --main-heading-letter-space: -0.02rem;
+    --main-heading-weight: 700;
+    --main-heading-line-height: 1.90;
+
+    --sub-heading-size: 3rem;
+    --sub-heading-color: black;
+    
+    --regular-text-size: 1.8rem;
+    --regular-text-weight: 400;
+    --regular-text-letter-space: 0.01rem;
+    --regular-text-letter-height: 1.6;
+    --regular-text-color: black;
+
+    --navbar-height: 100px;
+
+}
+
+html {
+    font-size: 62.5%;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0
+}
+
+body {
+    font-family: var(--font-family);
+    line-height: var(--regular-text-letter-height);
+    font-weight: var(--regular-text-weight);
+}
+
+.container {
+    max-width: 1200px;
+    width: 90%;
+    margin: 0 auto;
+}
+
+h1, h2, h3, h4, h5 {
+    font-weight: var(--main-heading-weight);
+    letter-spacing: var(--main-heading-letter-space);
+    line-height: var(--main-heading-line-height);
+    
+}
+
+
+h1 {
+    font-size: var(--main-heading-size);
+}
+
+h2, h3 {
+    font-size: var(--sub-heading-size);
+}
+
+p {
+    font-size: var(--regular-text-size);
+    letter-spacing: var(--regular-text-letter-space);
+}
+
+a, ul, ol, span {
+    display: inline-block;
+}
+
+a {
+    font-size: var(--regular-text-size);
+    text-decoration: none;
+}
+
+ul {
+    list-style: none;
+}
+
+
+.icon-about {
+    display: block;
+    width: 60px;
+}
+
+
+.icon-skills {
+    width: 100px;
+}
+
+.icon-footer {
+    width: 50px;
+}
+
+
+.btn {
+    color: black;
+    padding: 0.5rem 1rem;
+    border: 3px solid;
+    border-radius: 3rem;
+}
+
+.navbar {
+    height: var(--navbar-height);
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+
+.navbar-items {
+    display: flex;
+    gap: 5rem;
+}
+
+.about-section {
+    height: calc(100vh - var(--navbar-height));
+    min-height: 400px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin-bottom: 10rem;
+}
+
+.project-section, .skill-section{
+    margin-bottom: 18rem;
+}
+
+.description, .description-project {
+    margin-bottom: 2rem;
+}
+
+.perfil {
+    max-width: 900px;
+    width: 90%;
+}
+
+.connect-info {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+}
+
+
+.heading-projects-section, .heading-skill-section, .heading-footer-section {
+    margin-bottom: 7rem;
+    text-align: center;
+}
+
+.project-header {
+    text-align: center;
+}
+
+.project-body {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 5rem;
+}
